@@ -1,0 +1,5 @@
+
+{
+  "name": "Photo Fusion AI",
+  "description": "An application that uses Gemini to combine two photos of a person at different ages into a single, new image based on a user's creative prompt."
+}
